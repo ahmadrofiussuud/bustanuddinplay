@@ -1,0 +1,115 @@
+/* Portrait screens allow vertical scrolling while keeping both teams active. */
+@media (max-width: 1024px) and (orientation: portrait) {
+  .app-shell { overflow: visible; min-height: 100dvh; }
+  .topbar { height: auto; min-height: 60px; padding: 12px 18px; flex-wrap: wrap; gap: 12px; }
+  .brand { font-size: 19px; padding: 0; }
+  .topbar nav { order: 3; flex: 1 0 100%; justify-content: center; }
+  .topbar nav button { font-size: 13px; padding: 8px 12px; }
+  .topbar .fullscreen { margin-left: auto; padding: 8px; }
+  .home-page, .page, .result-page { width: auto; margin: 16px 14px 32px; padding: 20px 16px; }
+  .hero { min-height: 0; grid-template-columns: minmax(0, 1fr); }
+  .hero-copy { padding: 22px 16px 14px; }
+  .hero h1, .page h1 { font-size: clamp(30px, 9vw, 44px); line-height: 1; }
+  .hero-art, .school-preview { min-height: 185px; }
+  .feature-row, .quick-grid, .game-select-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .class-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 18px auto; }
+  .chapter-card { padding: 10px; gap: 9px; }
+  .chapter-card strong { font-size: 16px; }
+  .chapter-icon { width: 38px; height: 38px; flex-shrink: 0; }
+  .settings { grid-template-columns: minmax(0, 1fr); }
+  .settings label, .settings select, .settings .primary { min-width: 0; width: 100%; }
+  .setup-banner { padding: 12px; gap: 10px; }
+  .setup-banner h2 { font-size: 23px; }
+  .result-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .result-actions { flex-wrap: wrap; }
+  .app-shell.immersive:has(.tug-game, .tower-game, .racing-game) { height: auto; min-height: 100dvh; }
+  .tug-game, .racing-game, .tower-game {
+    position: relative; inset: auto; width: 100%; height: auto; min-height: 100dvh;
+    overflow: visible; display: block;
+  }
+  .tug-topbar, .racing-topbar, .tower-topbar {
+    height: auto; min-height: 0; max-height: none; padding: 9px 10px; gap: 8px; flex-wrap: wrap;
+  }
+  .tug-topbar h1, .racing-topbar h1, .tower-topbar h1 { font-size: 19px; }
+  .tug-topbar small, .racing-topbar small, .tower-topbar small { display: none; }
+  .tug-top-actions, .racing-actions, .tower-actions {
+    margin: 0; width: 100%; display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 5px;
+  }
+  .tug-tool, .racing-tool, .tower-tool, .tug-timer, .racing-timer, .tower-actions > strong {
+    min-width: 0; height: auto; min-height: 34px; padding: 5px 8px; font-size: 12px;
+  }
+  .tug-volume, .racing-volume, .tower-volume { display: none; }
+  .tug-board, .racing-board, .tower-board {
+    height: auto; min-height: 0; padding: 12px; gap: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto;
+    align-items: stretch;
+  }
+  .duel-field, .racing-arena-panel, .tower-arena {
+    grid-column: 1 / -1; grid-row: 1; height: clamp(180px, 55vw, 300px);
+    min-width: 0;
+  }
+  .tug-team-panel, .racing-team-panel, .tower-workspace {
+    min-width: 0; padding: 10px; gap: 8px; border-radius: 12px; overflow: visible;
+  }
+  .tug-team-panel.blue, .racing-team-panel.blue, .tower-workspace.blue { grid-column: 1; grid-row: 2; }
+  .tug-team-panel.red, .racing-team-panel.red { grid-column: 2; grid-row: 2; }
+  .tug-team-heading, .racing-team-heading, .tower-team-heading { gap: 5px; margin: 0; }
+  .tug-team-symbol, .racing-team-heading > span, .tower-team-heading > span {
+    width: 25px; height: 25px; flex: 0 0 25px; font-size: 14px; border-radius: 7px;
+  }
+  .tug-team-heading h2, .racing-team-heading h2, .tower-team-heading h2 { font-size: 15px; line-height: 1.15; }
+  .tug-team-heading small, .racing-team-heading small, .tower-team-heading small { font-size: 10px; }
+  .tug-question, .racing-question { min-height: 72px; padding: 6px; margin: 0; overflow-wrap: anywhere; }
+  .tug-question strong, .racing-question strong { font-size: clamp(15px, 4vw, 21px); }
+  .tug-answer-display, .racing-display { min-height: 38px; padding: 4px; margin: 0; font-size: 20px; }
+  .tug-keypad, .racing-keypad { gap: 6px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tug-key, .racing-keypad button {
+    min-width: 0; min-height: 44px; font-size: 16px; border-radius: 8px; padding: 0;
+  }
+  .tug-key.delete, .tug-key.submit, .racing-keypad button.delete, .racing-keypad button.submit { font-size: 10px; }
+  .tug-team-feedback, .tug-correct-count, .racing-feedback { font-size: 10px; overflow-wrap: anywhere; }
+  .duel-status { top: 4%; font-size: 14px; padding: 3px 7px; }
+  .duel-guide { bottom: 3%; font-size: 10px; padding: 3px 7px; }
+  .racing-scene { min-height: 0; }
+  .racing-lane { min-height: 32px; }
+  .racing-vehicle { width: clamp(48px, 15vw, 85px); }
+  /* Construction needs a wide grid and touch targets on phones. */
+  .tower-board { grid-template-columns: minmax(0, 1fr); }
+  .tower-workspace.blue, .tower-workspace.red { grid-column: 1; grid-row: auto; }
+  .tower-workspace { padding: 12px; }
+  .tower-grid { flex: none; width: 100%; height: auto; min-height: 0; aspect-ratio: 8 / 6; }
+  .tower-palette button, .tower-controls button { min-height: 40px; font-size: 12px; }
+}
+
+@media (min-width: 761px) and (max-width: 1024px) and (orientation: portrait) {
+  .home-page, .page, .result-page { margin: 20px auto 36px; width: calc(100% - 40px); padding: 24px; }
+  .feature-row, .quick-grid, .game-select-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .class-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .tug-board, .racing-board, .tower-board { padding: 16px; gap: 16px; }
+  .tug-team-panel, .racing-team-panel, .tower-workspace { padding: 16px; gap: 10px; }
+  .tower-board { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tower-workspace.blue { grid-column: 1; grid-row: 2; }
+  .tower-workspace.red { grid-column: 2; grid-row: 2; }
+  .tower-grid { flex: 1; aspect-ratio: 8 / 6; }
+  .tug-key, .racing-keypad button { min-height: 52px; }
+}
+
+/* Touch tablets in landscape retain the three-column classroom layout. */
+@media (min-width: 761px) and (max-width: 1100px) and (orientation: landscape) and (pointer: coarse) {
+  .tug-board, .racing-board { grid-template-columns: minmax(0, 26fr) minmax(0, 48fr) minmax(0, 26fr); gap: 10px; padding: 10px; }
+  .tower-board { grid-template-columns: minmax(0, 32fr) minmax(0, 36fr) minmax(0, 32fr); gap: 10px; padding: 10px; }
+  .tug-team-panel, .racing-team-panel, .tower-workspace { min-width: 0; padding: 10px; }
+  .tug-keypad, .racing-keypad, .tower-palette, .tower-controls { gap: 6px; }
+  .tug-topbar, .racing-topbar, .tower-topbar { gap: 10px; }
+  .tug-top-actions, .racing-actions, .tower-actions { gap: 5px; }
+  .tower-grid { min-height: 120px; }
+}
+
+@media (max-height: 560px) and (orientation: landscape) and (pointer: coarse) {
+  .tug-topbar, .racing-topbar, .tower-topbar { padding: 4px 8px; gap: 6px; }
+  .tug-topbar small, .racing-topbar small, .tower-topbar small { display: none; }
+  .tug-volume, .racing-volume, .tower-volume { display: none; }
+  .tug-key, .racing-keypad button { min-height: 28px; }
+  .tug-question, .racing-question { min-height: 38px; padding: 4px; }
+  .tower-grid { min-height: 90px; }
+}

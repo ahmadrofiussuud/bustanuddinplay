@@ -10,6 +10,7 @@ import './racing.css';
 import './racing-polish.css';
 import './tower.css';
 import './tower-polish.css';
+import './responsive.css';
 
 export const metadata: Metadata = {
   title: 'MathPlay SD — Belajar Matematika Jadi Seru',

@@ -113,3 +113,74 @@
   .tug-question, .racing-question { min-height: 38px; padding: 4px; }
   .tower-grid { min-height: 90px; }
 }
+
+/* Phone content cards and typography. Keep the desktop layout unchanged. */
+@media (max-width: 600px) {
+  .app-shell:not(.immersive) .topbar {
+    display: flex; flex-wrap: wrap; height: auto; padding: 10px 14px;
+    gap: 10px; justify-content: space-between;
+  }
+  .topbar .brand { min-width: 0; font-size: 18px; gap: 7px; }
+  .topbar .brand-mark { font-size: 17px; padding: 4px 6px; }
+  .topbar nav { order: 3; flex: 1 0 100%; display: flex; gap: 4px; margin: 0; }
+  .topbar nav button { flex: 1; min-width: 0; padding: 9px 4px; font-size: 13px; }
+  .topbar .fullscreen { margin-left: auto; }
+  .home-page, .page, .result-page {
+    width: auto; min-width: 0; margin: 12px 10px 24px; padding: 12px;
+  }
+  .home-page { padding: 0; }
+  .hero { min-height: 0; border-width: 3px; border-radius: 20px; }
+  .hero-copy { padding: 18px 16px 16px; }
+  .hero h1 { font-size: clamp(28px, 8.3vw, 43px); line-height: 1.05; margin: 8px 0 12px; }
+  .hero .lead { font-size: 15px; line-height: 1.45; margin: 0 0 15px; }
+  .hero .primary.big { font-size: 15px; padding: 11px 16px; }
+  .school-preview {
+    min-height: 0; aspect-ratio: 16 / 9; background-size: cover; background-position: center;
+  }
+  .feature-row, .quick-grid, .game-select-grid { gap: 10px; margin-top: 12px; }
+  .feature { min-width: 0; padding: 10px 12px; gap: 10px; }
+  .feature > span { font-size: 23px; flex: 0 0 auto; }
+  .feature b, .mini-game b { line-height: 1.2; }
+  .feature small, .mini-game small { line-height: 1.4; }
+  .section-heading { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin: 20px 2px 8px; }
+  .section-heading h2 { font-size: 23px; line-height: 1.2; }
+  .section-heading .text-button { padding: 4px 0; color: #123e80; text-align: left; }
+  .mini-game { min-width: 0; padding: 12px; gap: 10px; border-radius: 15px; }
+  .mini-game > span { font-size: 22px; flex: 0 0 auto; }
+  .mini-game > div { flex: 1; min-width: 0; }
+  .mini-game b { font-size: 18px; }
+  .mini-game i { font-size: 16px; }
+  .page, .result-page { min-height: 0; border-radius: 18px; }
+  .page-head { gap: 10px; align-items: flex-start; padding-bottom: 12px; }
+  .page-head > div { min-width: 0; }
+  .page-head .back { flex: 0 0 36px; width: 36px; height: 36px; font-size: 20px; }
+  .page-head h1 { font-size: clamp(23px, 6.5vw, 32px); line-height: 1.15; margin: 0; overflow-wrap: anywhere; }
+  .page-head p { font-size: 14px; line-height: 1.4; }
+  .class-grid { margin: 14px auto 8px; gap: 10px; }
+  .class-card { min-height: 95px; padding: 8px; border-radius: 14px; }
+  .class-avatar { height: auto; font-size: 32px; line-height: 1.2; }
+  .class-card strong { font-size: 17px; }
+  .class-card i { width: 23px; height: 23px; font-size: 9px; right: 4px; top: 4px; }
+  .chapter-list { margin: 16px auto 6px; gap: 10px; }
+  .chapter-card { min-width: 0; align-items: center; padding: 9px; gap: 8px; }
+  .chapter-card > span:nth-child(2) { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+  .chapter-card .arrow { font-size: 18px; flex: 0 0 auto; }
+  .chapter-card small { font-size: 12px; line-height: 1.35; }
+  .chapter-icon { width: 34px; height: 34px; font-size: 15px; border-radius: 9px; }
+  .game-card { min-height: 0; padding: 14px; border-radius: 15px; }
+  .game-card > span { font-size: 25px; }
+  .game-card b { font-size: 19px; }
+  .setup-card { margin: 14px auto 0; padding: 10px; border-radius: 15px; }
+  .setup-banner { flex-wrap: wrap; gap: 8px; padding: 10px; }
+  .setup-banner .game-illustration { min-width: 0; height: auto; padding: 6px 9px; font-size: 13px; }
+  .setup-banner h2 { font-size: 21px; line-height: 1.15; }
+  .setup-banner p { font-size: 13px; line-height: 1.4; }
+  .settings { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin: 12px 0; padding: 10px; }
+  .settings label, .settings select { width: 100%; min-width: 0; }
+  .racing-setup-note { padding: 8px; font-size: 13px; line-height: 1.4; }
+  .result-page h1 { font-size: 27px; line-height: 1.15; }
+  .result-page h2 { font-size: 23px; }
+  .result-grid { gap: 8px; }
+  .result-grid div { min-width: 0; padding: 8px; overflow-wrap: anywhere; }
+  .result-actions { gap: 8px; }
+}

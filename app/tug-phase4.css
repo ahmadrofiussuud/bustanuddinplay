@@ -1,0 +1,33 @@
+.tug-volume{display:flex;align-items:center;gap:5px;background:#f4fbfd;border:2px solid #afd6e3;border-radius:11px;padding:0 8px;height:42px;color:#5a7788;font-size:11px;font-weight:900}.tug-volume input{width:72px;accent-color:#2677d8}.tug-tool.active{background:#dff5ff;border-color:#2677d8;color:#2677d8}.tug-rope.paused{transition:none}
+.app-shell.immersive:has(.tug-game,.tower-game,.racing-game) {padding:0;display:block;height:100dvh;min-height:0}
+.app-shell.immersive:has(.tug-game)::after {display:none}
+.tug-game {position:fixed;inset:0;z-index:10;width:100%;height:100dvh;min-height:0;grid-template-rows:clamp(52px,9vh,80px) minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+.tug-board {grid-template-columns:minmax(0,24fr) minmax(0,52fr) minmax(0,24fr);grid-template-rows:minmax(0,1fr);gap:clamp(5px,.8vw,16px);padding:clamp(5px,.8vw,16px);background:#d9f2fb}
+.tug-board:before {display:none}
+.tug-team-panel {min-height:0;padding:clamp(6px,1vw,20px);background:#f8fcff}
+.tug-team-panel.red {background:#fff9f7}
+.tug-team-panel.red .tug-question {background:#ffe9e5;border-color:#ffcfc7}
+.tug-team-panel.red .tug-question small {color:#a13d42}
+.tug-keypad {flex:1;min-height:0;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));margin-top:1vh}
+.tug-key {min-height:0;padding:0;font-size:clamp(20px,2vw,46px)}
+.tug-key.delete,.tug-key.submit {font-size:clamp(11px,1.15vw,26px)}
+.tug-question strong {font-size:clamp(17px,1.95vw,48px)}
+.tug-topbar {padding:0 1.1vw;gap:1vw}
+.tug-top-actions {gap:.55vw}
+.duel-field {position:relative;min-width:0;overflow:hidden;border-radius:18px;border:4px solid white;background:#a5dc88 url('/assets/shared/school-field.webp') center/100% 100% no-repeat;box-shadow:0 4px #a5cbd6}
+.duel-group {position:absolute;width:100%;bottom:24%;pointer-events:none}
+.duel-group img {display:block;width:84%;margin:auto;height:auto;filter:drop-shadow(0 .6vh .25vh #67380b4d)}
+.duel-lines {position:absolute;bottom:19%;height:14%;left:42%;right:42%;border-left:.4vw solid #176bde;border-right:.4vw solid #e62942}
+.duel-lines:before {content:'';position:absolute;left:50%;height:100%;border-left:3px dashed white}
+.duel-status,.duel-guide {position:absolute;left:50%;transform:translateX(-50%);width:max-content;max-width:94%;text-align:center;color:white;font-weight:900;border-radius:14px;background:#102e58ed;padding:.7vh 1.3vw}
+.duel-status {top:9%;font:800 clamp(16px,1.9vw,46px)/1.3 'Baloo 2',sans-serif;border:3px solid white}
+.duel-guide {bottom:5%;font-size:clamp(12px,1.12vw,32px)}
+@media(max-width:1050px){.tug-volume{display:none}.tug-tool{padding:0 6px;font-size:12px}.tug-topbar h1{font-size:19px}.tug-topbar small{display:none}}
+@media(max-height:620px),(max-width:760px){
+ .tug-team-panel {min-height:0}.tug-team-heading small,.tug-topbar small,.tug-volume{display:none}
+ .tug-team-heading,.tug-question,.tug-answer-display{min-height:0;margin-bottom:3px;padding:2px}
+ .tug-team-symbol{width:24px;height:24px;font-size:14px}.tug-keypad{gap:4px}
+ .tug-team-feedback,.tug-correct-count{font-size:10px;padding:0;margin-top:5px;min-height:12px}
+ .tug-topbar,.tug-top-actions{flex-wrap:nowrap}.tug-top-actions{margin-left:auto}
+ .tug-tool,.tug-timer,.tug-back{min-width:0;height:auto;padding:4px;font-size:11px}
+}

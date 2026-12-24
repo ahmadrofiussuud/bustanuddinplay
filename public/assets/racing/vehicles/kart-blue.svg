@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" role="img" aria-label="Mobil balap biru">
+  <g stroke="#18324b" stroke-width="7" stroke-linejoin="round">
+    <path d="M37 91 63 55h76l28-29h45l32 37 28 9v32H39Z" fill="#2879e0"/>
+    <path d="M155 55 174 34h34l24 25-42 1Z" fill="#bfe9ff"/>
+    <path d="M70 83h113" stroke="#8ed4ff" stroke-width="9"/>
+    <path d="M217 76h23l12 18h-37Z" fill="#f6c84d"/>
+    <circle cx="83" cy="119" r="20" fill="#26394e"/><circle cx="83" cy="119" r="8" fill="#c4d4df"/>
+    <circle cx="218" cy="119" r="20" fill="#26394e"/><circle cx="218" cy="119" r="8" fill="#c4d4df"/>
+  </g><path d="M15 78h20M8 94h22" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+</svg>

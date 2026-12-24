@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Arena konstruksi matematika">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9edff6"/><stop offset="1" stop-color="#f1fbff"/></linearGradient></defs>
+  <rect width="900" height="700" fill="url(#sky)"/><circle cx="740" cy="105" r="45" fill="#ffd768"/>
+  <path d="M0 390q140-150 280 0t280 0 340 0v310H0Z" fill="#8acb7d"/><rect y="500" width="900" height="200" fill="#d8b477"/>
+  <path d="M60 500h780" stroke="#b48b58" stroke-width="7" stroke-dasharray="28 18"/>
+  <g stroke="#be6d43" stroke-width="12" fill="none" opacity=".85"><path d="M90 490V175h85v315M90 210h85M90 270h85M90 330h85M90 390h85"/><path d="M132 175 285 90M175 175h110"/><path d="M700 490V235h70v255M700 270h70M700 335h70M700 400h70"/></g>
+  <g fill="#f6c85f" stroke="#c9853c" stroke-width="5"><rect x="286" y="505" width="70" height="48" rx="6"/><rect x="370" y="505" width="70" height="48" rx="6"/><rect x="454" y="505" width="70" height="48" rx="6"/></g>
+  <g fill="#4eae75"><circle cx="55" cy="330" r="35"/><circle cx="115" cy="330" r="45"/><circle cx="845" cy="338" r="42"/><circle cx="790" cy="338" r="30"/></g>
+</svg>

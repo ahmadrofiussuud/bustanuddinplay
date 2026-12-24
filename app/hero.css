@@ -1,0 +1,10 @@
+.hero-sun{position:absolute;right:62px;top:22px;font-size:54px;line-height:1;filter:drop-shadow(0 3px 1px #b5801d55)}
+.hero-cloud{position:absolute;font-size:44px;line-height:1;opacity:.9}
+.cloud-one{left:28px;top:32px}.cloud-two{right:25%;top:82px;font-size:34px}
+.hero-tree{position:absolute;z-index:1;font-size:92px;line-height:1;filter:drop-shadow(0 5px 2px #35653655)}
+.tree-one{left:-20px;bottom:45px}.tree-two{right:-20px;bottom:54px;font-size:80px}
+.hero-character{position:absolute;z-index:2;bottom:39px;font-size:79px;line-height:1;filter:drop-shadow(0 6px 2px #35653655)}
+.character-one{left:25%}.character-two{left:46%;bottom:34px;font-size:72px}.character-three{right:5%;bottom:40px;font-size:70px}
+.hero-math-card{position:absolute;z-index:3;right:17%;top:76px;background:#fff5bf;border:5px solid #b87929;padding:7px 13px;border-radius:10px;text-align:center;font:900 18px Nunito;line-height:1.15;transform:rotate(-4deg);box-shadow:0 4px #8b5e2944}.hero-math-card b{color:#21844b}
+.school-preview {position:relative;min-height:250px;background:#a5dc88 url('/assets/shared/school-field.webp') center/100% 100% no-repeat}
+.school-preview img {position:absolute;bottom:23%;left:4%;width:92%;height:auto}

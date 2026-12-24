@@ -1,0 +1,20 @@
+/* Classroom game board: the product is designed for a shared screen and team play. */
+.immersive .play-page.classroom-play{max-width:1420px;background:#b9eafa;border:0;border-radius:20px;padding:22px 28px;box-shadow:0 8px 0 #19648d,0 18px 32px #06365055}
+.classroom-play .play-head{border:0;padding:0 10px 14px;align-items:center}
+.classroom-play .play-head>b{font:900 30px 'Baloo 2';color:#123f75}
+.classroom-play .play-head>span{background:#fff;border:3px solid #2675af;color:#123f75;box-shadow:0 3px #8ebaca}
+.classroom-play .play-layout{grid-template-columns:205px minmax(500px,1fr);gap:18px;margin-top:0;height:auto;min-height:560px}
+.classroom-play .play-layout aside{background:#edfaff;border:4px solid #fff;border-radius:16px;padding:14px 10px;box-shadow:0 4px #8ebaca;align-self:stretch}
+.classroom-play .play-layout aside h3{text-align:center;color:#123f75;font-size:21px;margin:3px 0 12px}
+.classroom-play .rank{padding:12px 4px;font-size:12px;background:#f8fdff;border-radius:8px;margin-bottom:7px;border:1px solid #b9dce8}
+.classroom-play .rank.active-rank{outline:3px solid #ffd22e;background:#fff8c9}
+.classroom-play .quiz{background:#6bb9ee;border:5px solid #fff;border-radius:18px;padding:14px 22px 20px;box-shadow:0 5px #4c8fbe;min-height:560px}
+.classroom-play .turn-label{margin:0 auto 8px;background:#dff4ff;border-color:#2675af!important;color:#123f75;padding:5px 16px}
+.classroom-play .question-card{background:#d9f1ff;border:0;border-radius:12px;max-width:760px;min-height:82px;padding:10px 18px;margin:0 auto 10px;box-shadow:0 3px #8bbbd0}
+.classroom-play .question-art{display:none}.classroom-play .question-card h2{font-size:25px;color:#123f75}
+.classroom-play .answers{max-width:760px;gap:8px}.classroom-play .answers button{background:#f8fdff;border:2px solid #73b1d1;padding:9px;font-size:17px;box-shadow:0 3px #4b8db2}
+.classroom-play .tug-arena{max-width:760px;height:250px;margin:15px auto 0;border:0;border-radius:15px;background:linear-gradient(#9bddf7 0 52%,#81bd65 52%);box-shadow:inset 0 -10px #599853}
+.classroom-play .tug-arena:before{content:'TIM BELAJAR BERSAMA';position:absolute;z-index:4;left:50%;top:10px;transform:translateX(-50%);background:#fff;color:#2675af;border-radius:12px;padding:5px 12px;font-size:11px;font-weight:900;white-space:nowrap}
+.classroom-play .runner{width:58px;height:62px;font-size:17px;border:4px solid #fff}.classroom-play .rope{top:58%;height:14px}.classroom-play .win-line{top:18%;height:65%}
+.classroom-play .feedback{background:#fff;border:3px solid #ffd22e;color:#123f75;margin-top:10px}
+@media(max-width:800px){.classroom-play .play-layout{grid-template-columns:1fr}.classroom-play .play-layout aside{display:none}.classroom-play .quiz{padding:12px 10px}.classroom-play .tug-arena{height:210px}.classroom-play .question-card h2{font-size:21px}}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Bustanuddin Play Tarik Tambang asset review preview</title>
+  <desc id="desc">Neutral composition preview showing blue and red team zones, a central rope, school arena background, and pending asset slots.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#91d8ef"/><stop offset="1" stop-color="#c3eff6"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#81bd65"/><stop offset="1" stop-color="#61a353"/></linearGradient>
+    <pattern id="checker" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#eef4f6"/><rect width="12" height="12" fill="#dfe9ed"/><rect x="12" y="12" width="12" height="12" fill="#dfe9ed"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#e8f3f7"/>
+  <text x="80" y="70" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#2474aa" letter-spacing="3">BUSTANUDDIN PLAY · PHASE 02</text>
+  <text x="80" y="125" font-family="Arial,sans-serif" font-size="42" font-weight="800" fill="#17345e">Tarik Tambang — Asset Review Board</text>
+  <rect x="1120" y="84" width="380" height="48" rx="24" fill="#fff1c5" stroke="#e4b52a" stroke-width="3"/>
+  <text x="1310" y="114" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="800" fill="#bd7d00">WAITING FOR APPROVED ASSETS</text>
+  <rect x="80" y="170" width="1440" height="470" rx="22" fill="url(#sky)" stroke="white" stroke-width="10"/>
+  <rect x="520" y="260" width="560" height="105" fill="#d8e7df" stroke="#8296a4" stroke-width="6"/>
+  <rect x="620" y="300" width="95" height="50" fill="#91c8df" stroke="#62849a" stroke-width="5"/>
+  <rect x="885" y="300" width="95" height="50" fill="#91c8df" stroke="#62849a" stroke-width="5"/>
+  <rect x="80" y="440" width="1440" height="200" fill="url(#ground)"/>
+  <rect x="145" y="295" width="220" height="56" rx="15" fill="#2677d8" stroke="white" stroke-width="5"/>
+  <text x="255" y="331" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="white">BLUE TEAM ZONE</text>
+  <rect x="1235" y="295" width="220" height="56" rx="15" fill="#e94b55" stroke="white" stroke-width="5"/>
+  <text x="1345" y="331" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="white">RED TEAM ZONE</text>
+  <rect x="610" y="205" width="380" height="48" rx="14" fill="white" stroke="#2677d8" stroke-width="4"/>
+  <text x="800" y="236" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="800" fill="#2677d8">SHARED CLASSROOM ARENA</text>
+  <line x1="280" y1="470" x2="1320" y2="470" stroke="#7b4e29" stroke-width="22" stroke-linecap="round"/>
+  <line x1="280" y1="470" x2="1320" y2="470" stroke="#d1924d" stroke-width="13" stroke-linecap="round" stroke-dasharray="22 8"/>
+  <line x1="800" y1="390" x2="800" y2="590" stroke="#ffd22e" stroke-width="6" stroke-dasharray="14 10"/>
+  <rect x="630" y="382" width="340" height="38" rx="10" fill="white"/>
+  <text x="800" y="407" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="800" fill="#2677d8">ROPE CONTACT + CENTER MARKER</text>
+  <rect x="520" y="690" width="560" height="72" rx="12" fill="url(#checker)" stroke="#99b7c4" stroke-width="3" stroke-dasharray="8 8"/>
+  <text x="800" y="733" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="800" fill="#7996a3">CHARACTER / EFFECT ASSETS PENDING APPROVAL</text>
+  <text x="80" y="825" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#55758a">Neutral composition only — no placeholder artwork is presented as final.</text>
+</svg>
